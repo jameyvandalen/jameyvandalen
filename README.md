@@ -1,6 +1,6 @@
 # Jamey van Dalen
 
-Cybersecurity BSc student at Hogeschool van Amsterdam, focused on offensive security and web application testing (working toward red teaming and adversary simulation).
+Cybersecurity BSc student at University of Applied Sciences Amsterdam, focused on offensive security and web application testing (working toward red teaming and adversary simulation).
 
 Before going deep into testing, I built the systems I now look for bugs in, most recently a headless webshop built solo (React, WooCommerce, and a custom PHP middleware layer for caching, rate limiting, CSRF protection and payment flows). Currently running a whitebox and blackbox web app pentest for an external client as part of my degree (under NDA, OWASP methodology).
 
